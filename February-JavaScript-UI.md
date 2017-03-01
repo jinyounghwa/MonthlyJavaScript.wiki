@@ -1,4 +1,5 @@
-[February](https://github.com/jinyounghwa/MonthlyJavaScript/tree/master/February)
+[February](https://github.com/jinyounghwa/MonthlyJavaScript/tree/master/February)  
+
 1. 네이버 스타일과 비슷하게 작성
 2. 모바일 터치이벤트 부분 공부못하여 터치만 가능
 3. DOMContentLoaded 공부 완료 
