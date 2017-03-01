@@ -8,5 +8,6 @@ Welcome to the MonthlyJavaScript wiki!
 
 3. 매월 하나정도는 만들어 보는 강제성을 부여하여 게으름을 퇴치한다.  
 
--바로가기 링크
+-바로가기 링크  
+
 [2월](https://github.com/jinyounghwa/MonthlyJavaScript/wiki/February-JavaScript-UI)
